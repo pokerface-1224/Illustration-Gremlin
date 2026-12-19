@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
   "name": "Illustration-Gremlin",
   "version": "1.4.0",
+=======
+  "name": "<插件名称>",
+  "version": "1.0.0",
+>>>>>>> 174b813b07201bc2884f980f4feeb279f65590df
   "scripts": {
     "build": "vite build",
     "watch": "vite build --watch --mode development",

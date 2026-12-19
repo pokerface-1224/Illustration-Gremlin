@@ -1,6 +1,9 @@
 node_modules
+<<<<<<< HEAD
 illustrations
 .codex
+=======
+>>>>>>> 174b813b07201bc2884f980f4feeb279f65590df
 
 .DS_Store
 Thumbs.db
