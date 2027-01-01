@@ -3,6 +3,12 @@ import { App } from 'vue';
 
 const app = createApp(Panel);
 
+<<<<<<< HEAD
+=======
+const pinia = createPinia();
+app.use(pinia);
+
+>>>>>>> 3afda1c6d1792adaadedc8e421fee8550220779c
 declare module 'vue' {
   interface ComponentCustomProperties {
     t: typeof t;
@@ -16,6 +22,10 @@ const i18n = {
 app.use(i18n);
 
 export function initPanel() {
+<<<<<<< HEAD
   const $app = $('<div id="troublemaker_forbidden_library">').appendTo('#extensions_settings2');
+=======
+  const $app = $('<div id="tavern_extension_example">').appendTo('#extensions_settings2');
+>>>>>>> 3afda1c6d1792adaadedc8e421fee8550220779c
   app.mount($app[0]);
 }
